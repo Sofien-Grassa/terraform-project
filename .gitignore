@@ -1,0 +1,16 @@
+# Terraform — state et cache local
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+
+# ⚠️ Fichiers sensibles — NE JAMAIS committer sur Git
+terraform.tfvars
+*.pem
+*.ppk
+*.key
+*.pub
